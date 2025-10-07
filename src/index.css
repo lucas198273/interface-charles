@@ -8,10 +8,10 @@ text-size-adjust: 100%;
 }
 
 
-@import "tailwindcss";
+/* Tailwind v4: import preflight and include utilities */
+@import "tailwindcss/preflight";
 
-/* Camada utilities */
-@tailwind utilities;
+@import "tailwindcss/utilities";
 
 
 /* Aplica no topo */

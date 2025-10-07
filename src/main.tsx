@@ -7,7 +7,6 @@ import "./App.css";
 import AppContent from "./App";
 import { ToastContainer } from "react-toastify";
 import { ChakraProvider } from "@chakra-ui/react";
-import { CartProvider } from "././../contexts/CartContext";
 import theme from "./styles/theme";
 
 createRoot(document.getElementById("root")!).render(
@@ -15,10 +14,8 @@ createRoot(document.getElementById("root")!).render(
     <ChakraProvider theme={theme}>
       <BrowserRouter>
         <HelmetProvider> {/* Adicione o HelmetProvider aqui */}
-          <CartProvider>
             <AppContent />
             <ToastContainer />
-          </CartProvider>
         </HelmetProvider>
       </BrowserRouter>
     </ChakraProvider>
